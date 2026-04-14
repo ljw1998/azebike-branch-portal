@@ -1,0 +1,92 @@
+:root {
+  --color-primary: #1A1A1A;
+  --color-primary-hover: #333333;
+  --color-primary-active: #000000;
+
+  --color-background: #F5F5F5;
+  --color-background-elevated: #FFFFFF;
+  --color-text-primary: rgba(0, 0, 0, 0.85);
+  --color-text-secondary: rgba(0, 0, 0, 0.45);
+  --color-border: #E0E0E0;
+
+  --sidebar-width: 200px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 64px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.ant-btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.ant-btn-primary:hover {
+  background-color: var(--color-primary-hover) !important;
+  border-color: var(--color-primary-hover) !important;
+}
+
+.ant-input:focus,
+.ant-input-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 2px rgba(26, 26, 26, 0.1) !important;
+}
+
+/* Dark-themed branch selector in header — black bg, white border, white text */
+.ant-select.branch-selector-dark .ant-select-selector {
+  background-color: #1d1d1d !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 6px !important;
+}
+.ant-select.branch-selector-dark .ant-select-selection-item,
+.ant-select.branch-selector-dark .ant-select-selection-placeholder,
+.ant-select.branch-selector-dark .ant-select-selector .ant-select-selection-item,
+.ant-select.branch-selector-dark .ant-select-selector .ant-select-selection-placeholder {
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  opacity: 1 !important;
+}
+.ant-select.branch-selector-dark:hover .ant-select-selector {
+  border-color: #85c4bd !important;
+}
+.ant-select.branch-selector-dark.ant-select-focused .ant-select-selector {
+  border-color: #85c4bd !important;
+  box-shadow: 0 0 0 2px rgba(133, 196, 189, 0.2) !important;
+}
+.ant-select.branch-selector-dark .ant-select-arrow,
+.ant-select.branch-selector-dark .ant-select-arrow .anticon,
+.ant-select.branch-selector-dark .ant-select-arrow svg {
+  color: #ffffff !important;
+}
+
+@media (max-width: 767px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+  .mobile-full-width {
+    width: 100% !important;
+  }
+}
